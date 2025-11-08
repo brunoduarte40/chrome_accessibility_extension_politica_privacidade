@@ -1,0 +1,85 @@
+# Política de Privacidade da Extensão Wally Monitor
+
+**Última atualização: 8 de novembro de 2024**
+
+A sua privacidade é importante para nós. A extensão Wally Monitor ("Wally") foi projetada com a privacidade como prioridade máxima.
+
+## 1. Coleta e Uso de Dados
+
+**O Wally NÃO coleta, armazena remotamente, transmite ou vende nenhuma informação pessoal ou dado do usuário.**
+
+### Como o Wally Funciona
+
+Para realizar sua função de auditoria de acessibilidade WCAG 2.1, o Wally:
+
+- **Acessa o conteúdo da página** (código HTML, textos, atributos e estrutura DOM) da aba ativa **somente quando você ativa a extensão** através dos botões "Analisar Página Atual" ou "Gravar Jornada do Usuário"
+- **Análise 100% local**: Toda a análise é feita inteiramente no seu computador usando a biblioteca open-source axe-core (Deque Systems)
+- **Nenhum dado é enviado**: Os dados da página **nunca** são enviados para nossos servidores ou para terceiros
+- **Armazenamento local**: Os resultados das análises são armazenados **apenas localmente** no seu navegador usando chrome.storage.local
+- **Controle total**: Você controla quando e onde a análise acontece. O Wally só age quando você solicita explicitamente
+
+### Dados Armazenados Localmente
+
+O Wally armazena localmente no seu navegador:
+
+- Resultados das análises de acessibilidade realizadas
+- Estado da gravação de jornada (se ativada)
+- Preferências de filtros de severidade
+
+**Importante**: Esses dados são armazenados apenas no seu dispositivo e podem ser limpos a qualquer momento removendo a extensão ou limpando os dados do navegador.
+
+## 2. Permissões Solicitadas
+
+O Wally solicita as seguintes permissões para funcionar:
+
+### **activeTab**
+Permite analisar a página ativa quando você clica em "Analisar Página Atual". Não monitora sua navegação.
+
+### **scripting**
+Necessário para injetar o script de análise axe-core nas páginas que você escolhe auditar e para destacar elementos com problemas de acessibilidade.
+
+### **storage**
+Utilizado exclusivamente para armazenar localmente os resultados das análises no seu navegador. Nenhum dado é enviado para servidores externos.
+
+### **webNavigation**
+Usado pela funcionalidade "Gravação de Jornada do Usuário" para detectar quando você navega entre páginas durante uma gravação ativa. Esta permissão só é utilizada quando você inicia explicitamente uma gravação e é desativada ao parar.
+
+### **host (<all_urls>)**
+Permite que o Wally analise qualquer website que você visite, incluindo intranets corporativas, aplicações web internas e páginas com iframes de diferentes domínios. A extensão só executa análises quando você solicita explicitamente.
+
+## 3. Código de Terceiros
+
+O Wally utiliza a biblioteca open-source **axe-core** (versão 4.10.2) da Deque Systems, incluída localmente no pacote da extensão. Não carregamos código de servidores externos ou CDNs.
+
+## 4. Compartilhamento de Dados
+
+**O Wally não compartilha, vende ou transmite dados para terceiros.** Toda análise é processada localmente no seu navegador.
+
+## 5. Seus Direitos
+
+Você tem controle total sobre seus dados:
+
+- **Excluir dados**: Remova a extensão ou limpe os dados do navegador
+- **Controlar análises**: A extensão só age quando você solicita explicitamente
+- **Transparência**: Todo o código é revisável e a biblioteca axe-core é open-source
+
+## 6. Segurança
+
+- Política de Segurança de Conteúdo (CSP) rigorosa no manifest.json
+- Nenhum código remoto é carregado ou executado
+- Análise executada em sandbox do navegador
+- Sem conexões externas
+
+## 7. Alterações nesta Política
+
+Notificaremos sobre mudanças significativas nesta política através de atualizações da extensão na Chrome Web Store.
+
+## 8. Contato
+
+Se tiver qualquer dúvida sobre nossa política de privacidade, entre em contato conosco em:
+
+**Email**: contato-plugin@equallyze.com
+
+---
+
+**Compromisso com a Privacidade**: O Wally Monitor é uma ferramenta de auditoria de acessibilidade que funciona 100% offline. Respeitamos sua privacidade e não coletamos dados pessoais.
